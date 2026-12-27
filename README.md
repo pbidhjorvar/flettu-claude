@@ -23,11 +23,8 @@ account to Claude Desktop and the mobile app.
 ## What is included
 
 - **Connector**: Flettu's MCP server at `https://flettu.is/api/mcp` (OAuth sign-in).
-- **Skill** `flettu`: how to research a company, compare and cite sources,
-  and how to present Icelandic figures.
-
-Searches, company figures, comparisons and screens use a small amount of your
-Flettu credit; Claude tells you the price before larger jobs. Source pages and
-exports are free.
+- **Eight skills**: company profile, peer comparison, industry report, owners and
+  board, filed reports, coverage, customer list and the general guide. See
+  [plugins/flettu/README.md](plugins/flettu/README.md).
 
 Help: [flettu.is/tengingar](https://flettu.is/tengingar) · flettu@flettu.is

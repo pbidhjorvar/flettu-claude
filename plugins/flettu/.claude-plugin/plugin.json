@@ -1,12 +1,21 @@
 {
   "name": "flettu",
-  "version": "1.1.0",
-  "description": "Icelandic company data with sourced annual-report figures: search, company profiles, financials, comparisons and screens. Sign in with your Flettu account on first use.",
+  "displayName": "Flettu",
+  "version": "1.2.0",
+  "description": "Research Icelandic companies from their filed annual reports: find a company, read its figures with the source page, compare peers, rank an industry and see recorded owners and board. Needs a Flettu account.",
   "author": {
     "name": "Flettu",
     "email": "flettu@flettu.is",
     "url": "https://flettu.is"
   },
   "homepage": "https://flettu.is/tengingar",
-  "keywords": ["iceland", "company data", "annual reports", "ársreikningar", "fyrirtæki"]
+  "repository": "https://github.com/pbidhjorvar/flettu-claude",
+  "license": "MIT",
+  "keywords": [
+    "iceland",
+    "company data",
+    "annual reports",
+    "financials",
+    "ársreikningar"
+  ]
 }

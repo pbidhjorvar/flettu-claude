@@ -6,16 +6,22 @@
   },
   "metadata": {
     "description": "Flettu: Icelandic company data with sourced annual-report figures, for Claude.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "flettu",
       "source": "./plugins/flettu",
-      "description": "Search Icelandic companies, read sourced annual-report figures, compare companies and screen industries with Flettu. Sign in with your Flettu account on first use.",
-      "version": "1.1.0",
+      "description": "Research Icelandic companies from their filed annual reports: find a company, read its figures with the source page, compare peers, rank an industry and see recorded owners and board. Needs a Flettu account.",
+      "version": "1.2.0",
       "category": "data",
-      "keywords": ["iceland", "company data", "annual reports", "ársreikningar", "fyrirtæki"],
+      "keywords": [
+        "iceland",
+        "company data",
+        "annual reports",
+        "ársreikningar",
+        "fyrirtæki"
+      ],
       "homepage": "https://flettu.is/tengingar"
     }
   ]
