@@ -9,6 +9,7 @@
     "url": "https://flettu.is"
   },
   "homepage": "https://flettu.is/tengingar",
+  "privacyPolicyUrl": "https://flettu.is/personuvernd",
   "repository": "https://github.com/pbidhjorvar/flettu-claude",
   "license": "MIT",
   "keywords": [
